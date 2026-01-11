@@ -1,0 +1,13 @@
+{
+  "backend_url": "http://212.132.120.102:13141",
+  "version": "1.0.0",
+  "features": {
+    "video_calls": true,
+    "file_sharing": true,
+    "vault_enabled": true
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": "Server maintenance in progress"
+  }
+}
