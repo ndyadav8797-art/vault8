@@ -1,5 +1,5 @@
 {
-  "backend_url": "http://212.132.120.102:13141",
+  "backend_url": "https://api.dipshade.xyz",
   "version": "1.0.0",
   "features": {
     "video_calls": true,
